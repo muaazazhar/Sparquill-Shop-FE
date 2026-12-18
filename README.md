@@ -55,12 +55,9 @@ Mock mode is on by default locally (`VITE_USE_MOCK` unset or `true`). Production
 
 | Variable | Description |
 |----------|-------------|
-| `VITE_APP_NAME` | App display name |
-| `VITE_APP_URL` | Public site URL |
 | `VITE_API_BASE_URL` | REST API base URL (never hardcode in source) |
 | `VITE_USE_MOCK` | `true` = local mock API, `false` = real API |
 | `VITE_DEFAULT_THEME` | `light` or `dark` |
-| `VITE_SUPPORT_EMAIL` | Support contact shown in UI |
 | `VITE_DEV_PORT` | Vite dev server port |
 
 ## Scripts
