@@ -115,7 +115,7 @@ export default function AdminOrdersPage() {
   if (isError && !isLoading) {
     return (
       <>
-        <PageMeta title="Orders" description="Manage NovaCart customer orders." />
+        <PageMeta title="Orders" description="Manage Sparquill Shop customer orders." />
         <ErrorState onRetry={() => void refetch()} />
       </>
     );
@@ -123,7 +123,7 @@ export default function AdminOrdersPage() {
 
   return (
     <>
-      <PageMeta title="Orders" description="Manage NovaCart customer orders." />
+      <PageMeta title="Orders" description="Manage Sparquill Shop customer orders." />
 
       <motion.div
         className={styles.page}
@@ -132,7 +132,6 @@ export default function AdminOrdersPage() {
         transition={{ duration: 0.35, ease: [0.22, 1, 0.36, 1] }}
       >
         <PageHeader
-          eyebrow="Fulfillment"
           title="Orders"
           description="Review order history and update fulfillment status inline."
         />

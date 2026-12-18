@@ -71,7 +71,7 @@ export function AssistantPanel() {
       transition={{ duration: 0.28, ease: [0.22, 1, 0.36, 1] }}
       role="dialog"
       aria-modal="true"
-      aria-label="NovaCart shopping assistant"
+      aria-label="Sparquill Shop shopping assistant"
     >
       <header className={styles.panelHeader}>
         <div className={styles.panelBrand}>

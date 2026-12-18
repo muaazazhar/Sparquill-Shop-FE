@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { BrandLogo, COMPANY } from '@/brand';
+import { BrandLogo } from '@/brand';
 import { ROUTES } from '@/shared/constants';
 import { env } from '@/shared/config/env';
 import shared from './layout.module.scss';
@@ -26,13 +26,11 @@ export function StorefrontFooter() {
     <footer className={styles.footer}>
       <div className={styles.inner}>
         <div className={styles.brand}>
-          <Link to={ROUTES.home} className={styles.logo} aria-label="NovaCart home">
-            <BrandLogo product="novacart" withWordmark size={26} />
+          <Link to={ROUTES.home} className={styles.logo} aria-label="Sparquill Shop home">
+            <BrandLogo product="shop" withWordmark size={26} />
           </Link>
           <p className={styles.blurb}>
-            Curated essentials for modern living. A {COMPANY.name} product —
-            thoughtful commerce, transparent pricing, and a calm path from
-            browse to checkout.
+            Clothing, home, travel and tech. Prices and stock are shown on every product page.
           </p>
         </div>
 

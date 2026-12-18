@@ -17,13 +17,13 @@ export default function CategoriesPage() {
     <>
       <PageMeta
         title="Categories"
-        description="Browse NovaCart by category — apparel, footwear, home, and more."
+        description="Browse Sparquill Shop by category: clothing, footwear, home and more."
       />
 
       <div className="container section">
         <PageHeader
           title="Categories"
-          description="Explore curated groupings built around how you actually shop."
+          description="Pick a category to see its products."
         />
 
         {isError ? (

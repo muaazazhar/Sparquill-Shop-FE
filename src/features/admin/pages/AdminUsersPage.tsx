@@ -130,7 +130,7 @@ export default function AdminUsersPage() {
   if (isError && !isLoading) {
     return (
       <>
-        <PageMeta title="Users" description="Manage NovaCart customer accounts." />
+        <PageMeta title="Users" description="Manage Sparquill Shop customer accounts." />
         <ErrorState onRetry={() => void refetch()} />
       </>
     );
@@ -138,7 +138,7 @@ export default function AdminUsersPage() {
 
   return (
     <>
-      <PageMeta title="Users" description="Manage NovaCart customer accounts." />
+      <PageMeta title="Users" description="Manage Sparquill Shop customer accounts." />
 
       <motion.div
         className={styles.page}
@@ -147,7 +147,6 @@ export default function AdminUsersPage() {
         transition={{ duration: 0.35, ease: [0.22, 1, 0.36, 1] }}
       >
         <PageHeader
-          eyebrow="Accounts"
           title="Users"
           description="View registered customers and assign admin or manager roles."
         />

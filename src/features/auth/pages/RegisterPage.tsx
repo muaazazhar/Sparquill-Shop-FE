@@ -59,7 +59,7 @@ export default function RegisterPage() {
     <>
       <PageMeta
         title="Create account"
-        description="Join NovaCart to save favorites, track orders, and checkout faster."
+        description="Join Sparquill Shop to save favorites, track orders, and checkout faster."
       />
 
       <motion.div
@@ -69,7 +69,7 @@ export default function RegisterPage() {
         transition={{ duration: 0.35, ease: 'easeOut' }}
       >
         <div className={styles.header}>
-          <Typography.Title level={2} className={styles.title}>
+          <Typography.Title level={1} className={styles.title}>
             Create account
           </Typography.Title>
           <p className={styles.subtitle}>

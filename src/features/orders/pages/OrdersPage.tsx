@@ -40,7 +40,7 @@ export default function OrdersPage() {
 
   return (
     <>
-      <PageMeta title="Orders" description="View your NovaCart order history." />
+      <PageMeta title="Orders" description="View your Sparquill Shop order history." />
 
       <div className="container section">
         <PageHeader

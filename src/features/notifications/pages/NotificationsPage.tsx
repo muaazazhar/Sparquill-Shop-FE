@@ -56,7 +56,7 @@ export default function NotificationsPage() {
     <>
       <PageMeta
         title="Notifications"
-        description="Order updates, promotions, and account alerts from NovaCart."
+        description="Order updates, promotions, and account alerts from Sparquill Shop."
       />
 
       <div className="container section">

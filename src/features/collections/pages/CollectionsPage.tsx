@@ -15,7 +15,7 @@ export default function CollectionsPage() {
     <>
       <PageMeta
         title="Collections"
-        description="Seasonal edits and curated collections at NovaCart."
+        description="Seasonal collections at Sparquill Shop."
       />
 
       <div className="container section">

@@ -50,7 +50,7 @@ export default function AdminBrandsPage() {
   if (isError) {
     return (
       <>
-        <PageMeta title="Brands" description="Manage NovaCart brands." />
+        <PageMeta title="Brands" description="Manage Sparquill Shop brands." />
         <ErrorState onRetry={() => void refetch()} />
       </>
     );
@@ -58,7 +58,7 @@ export default function AdminBrandsPage() {
 
   return (
     <>
-      <PageMeta title="Brands" description="Manage NovaCart brands." />
+      <PageMeta title="Brands" description="Manage Sparquill Shop brands." />
       <motion.div
         className={styles.page}
         initial={{ opacity: 0, y: 12 }}
@@ -66,7 +66,6 @@ export default function AdminBrandsPage() {
         transition={{ duration: 0.35 }}
       >
         <PageHeader
-          eyebrow="Catalog"
           title="Brands"
           description="Browse brands backed by the catalog API."
         />

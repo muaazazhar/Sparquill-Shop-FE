@@ -17,7 +17,7 @@
 }
 
 .itemUnread {
-  border-color: rgba(15, 118, 110, 0.35);
+  border-color: rgba(15, 122, 95, 0.35);
   background: var(--nc-primary-soft);
 }
 
@@ -56,8 +56,6 @@
   border-radius: 999px;
   font-size: 0.75rem;
   font-weight: 600;
-  text-transform: uppercase;
-  letter-spacing: 0.04em;
   background: var(--nc-bg);
   color: var(--nc-primary);
 }

@@ -81,7 +81,7 @@ const NotFoundPage = lazy(
   () => import('@/shared/components/feedback/NotFoundPage'),
 );
 
-const RouteFallback = () => <LoadingLogo product="novacart" fullscreen />;
+const RouteFallback = () => <LoadingLogo product="shop" fullscreen />;
 
 export function AppRouter() {
   const element = useRoutes([

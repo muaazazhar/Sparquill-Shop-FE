@@ -89,13 +89,13 @@ export default function ProductsPage() {
     <>
       <PageMeta
         title="Shop"
-        description="Browse the full NovaCart catalog with filters for category, brand, price, and availability."
+        description="Browse the full Sparquill Shop catalog with filters for category, brand, price, and availability."
       />
 
       <div className="container section">
         <PageHeader
           title="Shop all"
-          description="Filter by category, brand, and price to find pieces that fit your rhythm."
+          description="Filter by category, brand, price or what’s in stock."
         />
 
         <div className="storefront-layout storefront-layout--sidebar">

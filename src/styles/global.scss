@@ -1,37 +1,37 @@
 @use './animations';
 
 /* -------------------------------------------------------------------------- */
-/* Novalith Labs theme tokens (canonical --nl-*, NovaCart aliases --nc-*)     */
+/* Sparquill theme tokens (canonical --nl-*, Sparquill Shop aliases --nc-*)     */
 /* Applied also via ThemeBridge from src/brand/tokens                         */
 /* -------------------------------------------------------------------------- */
 
 [data-theme='light'] {
-  --nl-bg: #f8fafc;
+  --nl-bg: #f7f6f2;
   --nl-surface: #ffffff;
   --nl-surface-elevated: rgba(255, 255, 255, 0.78);
-  --nl-ink: #0f172a;
-  --nl-muted: #64748b;
-  --nl-border: #e2e8f0;
-  --nl-primary: #2563eb;
-  --nl-primary-hover: #1d4ed8;
-  --nl-primary-soft: rgba(37, 99, 235, 0.1);
-  --nl-secondary: #7c3aed;
-  --nl-accent: #06b6d4;
-  --nl-success: #10b981;
-  --nl-warning: #f59e0b;
-  --nl-danger: #ef4444;
-  --nl-hero-glow: rgba(37, 99, 235, 0.14);
+  --nl-ink: #16191d;
+  --nl-muted: #5f6368;
+  --nl-border: #e3e1db;
+  --nl-primary: #0f7a5f;
+  --nl-primary-hover: #0b6650;
+  --nl-primary-soft: rgba(15, 122, 95, 0.1);
+  --nl-secondary: #52615a;
+  --nl-accent: #1f6f8b;
+  --nl-success: #2e8540;
+  --nl-warning: #b7791f;
+  --nl-danger: #c8372d;
+  --nl-hero-glow: transparent;
   --nl-glass-border: rgba(255, 255, 255, 0.55);
-  --nl-shadow: 0 2px 8px rgba(15, 23, 42, 0.06), 0 12px 28px rgba(15, 23, 42, 0.06);
-  --nl-error-soft: rgba(239, 68, 68, 0.12);
-  --nl-success-soft: rgba(16, 185, 129, 0.12);
-  --nl-heading-font: 'Manrope', 'Segoe UI', system-ui, sans-serif;
-  --nl-body-font: 'Inter', 'Segoe UI', system-ui, sans-serif;
-  --nl-mono-font: 'JetBrains Mono', ui-monospace, monospace;
-  --nl-display-font: 'Manrope', 'Segoe UI', system-ui, sans-serif;
-  --nl-selection-bg: rgba(37, 99, 235, 0.16);
-  --nl-selection-fg: #0f172a;
-  --nl-focus-ring: rgba(37, 99, 235, 0.45);
+  --nl-shadow: 0 2px 8px rgba(22, 25, 29, 0.06), 0 12px 28px rgba(22, 25, 29, 0.06);
+  --nl-error-soft: rgba(200, 55, 45, 0.12);
+  --nl-success-soft: rgba(46, 133, 64, 0.12);
+  --nl-heading-font: 'Host Grotesk', 'Segoe UI', system-ui, sans-serif;
+  --nl-body-font: 'Host Grotesk', 'Segoe UI', system-ui, sans-serif;
+  --nl-mono-font: 'Atkinson Hyperlegible Mono', ui-monospace, monospace;
+  --nl-display-font: 'Host Grotesk', 'Segoe UI', system-ui, sans-serif;
+  --nl-selection-bg: rgba(15, 122, 95, 0.16);
+  --nl-selection-fg: #16191d;
+  --nl-focus-ring: rgba(15, 122, 95, 0.45);
 
   --nc-bg: var(--nl-bg);
   --nc-surface: var(--nl-surface);
@@ -56,32 +56,32 @@
 }
 
 [data-theme='dark'] {
-  --nl-bg: #0f172a;
-  --nl-surface: #1e293b;
-  --nl-surface-elevated: rgba(30, 41, 59, 0.82);
-  --nl-ink: #f8fafc;
-  --nl-muted: #94a3b8;
-  --nl-border: #334155;
-  --nl-primary: #60a5fa;
-  --nl-primary-hover: #93c5fd;
-  --nl-primary-soft: rgba(96, 165, 250, 0.14);
-  --nl-secondary: #a78bfa;
-  --nl-accent: #22d3ee;
-  --nl-success: #34d399;
-  --nl-warning: #fbbf24;
-  --nl-danger: #f87171;
-  --nl-hero-glow: rgba(96, 165, 250, 0.14);
+  --nl-bg: #16191d;
+  --nl-surface: #1f2328;
+  --nl-surface-elevated: rgba(31, 35, 40, 0.82);
+  --nl-ink: #f7f6f2;
+  --nl-muted: #a0a7af;
+  --nl-border: #353b43;
+  --nl-primary: #4fd1ab;
+  --nl-primary-hover: #7be0c2;
+  --nl-primary-soft: rgba(79, 209, 171, 0.14);
+  --nl-secondary: #a9b8b0;
+  --nl-accent: #7cc0d8;
+  --nl-success: #6cc47c;
+  --nl-warning: #e3b04b;
+  --nl-danger: #ee8277;
+  --nl-hero-glow: transparent;
   --nl-glass-border: rgba(255, 255, 255, 0.08);
   --nl-shadow: 0 4px 16px rgba(0, 0, 0, 0.35), 0 16px 36px rgba(0, 0, 0, 0.35);
-  --nl-error-soft: rgba(248, 113, 113, 0.14);
-  --nl-success-soft: rgba(52, 211, 153, 0.14);
-  --nl-heading-font: 'Manrope', 'Segoe UI', system-ui, sans-serif;
-  --nl-body-font: 'Inter', 'Segoe UI', system-ui, sans-serif;
-  --nl-mono-font: 'JetBrains Mono', ui-monospace, monospace;
-  --nl-display-font: 'Manrope', 'Segoe UI', system-ui, sans-serif;
-  --nl-selection-bg: rgba(96, 165, 250, 0.22);
-  --nl-selection-fg: #f8fafc;
-  --nl-focus-ring: rgba(96, 165, 250, 0.45);
+  --nl-error-soft: rgba(238, 130, 119, 0.14);
+  --nl-success-soft: rgba(108, 196, 124, 0.14);
+  --nl-heading-font: 'Host Grotesk', 'Segoe UI', system-ui, sans-serif;
+  --nl-body-font: 'Host Grotesk', 'Segoe UI', system-ui, sans-serif;
+  --nl-mono-font: 'Atkinson Hyperlegible Mono', ui-monospace, monospace;
+  --nl-display-font: 'Host Grotesk', 'Segoe UI', system-ui, sans-serif;
+  --nl-selection-bg: rgba(79, 209, 171, 0.22);
+  --nl-selection-fg: #f7f6f2;
+  --nl-focus-ring: rgba(79, 209, 171, 0.45);
 
   --nc-bg: var(--nl-bg);
   --nc-surface: var(--nl-surface);
@@ -287,8 +287,6 @@ ol {
 .hero__eyebrow {
   font-size: 0.875rem;
   font-weight: 600;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
   color: var(--nc-primary);
   margin-bottom: 0.75rem;
 }
@@ -322,15 +320,6 @@ ol {
   justify-content: space-between;
   gap: 1.25rem;
   margin-bottom: 2rem;
-}
-
-.page-header__eyebrow {
-  font-size: 0.8125rem;
-  font-weight: 600;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: var(--nc-primary);
-  margin-bottom: 0.5rem;
 }
 
 .page-header__title {
@@ -381,7 +370,7 @@ ol {
 
 .error-state__icon {
   background: var(--nc-error-soft);
-  color: #dc2626;
+  color: #a92c23;
   font-weight: 700;
 }
 
@@ -518,19 +507,19 @@ ol {
   border-radius: 999px;
   background: rgba(255, 255, 255, 0.88);
   color: var(--nc-muted);
-  box-shadow: 0 4px 14px rgba(11, 18, 32, 0.12);
+  box-shadow: 0 4px 14px rgba(22, 25, 29, 0.12);
   transition:
     color 0.2s ease,
     transform 0.2s ease;
 }
 
 [data-theme='dark'] .product-card__wishlist {
-  background: rgba(11, 18, 32, 0.82);
+  background: rgba(22, 25, 29, 0.82);
 }
 
 .product-card__wishlist:hover,
 .product-card__wishlist--active {
-  color: #dc2626;
+  color: #a92c23;
 }
 
 .product-card__wishlist--active {
@@ -623,11 +612,11 @@ ol {
 }
 
 .stat-card__change--up {
-  color: #059669;
+  color: #2E8540;
 }
 
 .stat-card__change--down {
-  color: #dc2626;
+  color: #a92c23;
 }
 
 .stat-card__change-caption {

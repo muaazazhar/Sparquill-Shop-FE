@@ -34,7 +34,7 @@ export default function VerifyEmailConfirmPage() {
         if (cancelled) return;
         dispatch(setCredentials(response));
         setStatus('success');
-        message.success('Email verified. Welcome to NovaCart.');
+        message.success('Email verified. Welcome to Sparquill Shop.');
         window.setTimeout(() => {
           navigate(ROUTES.home, { replace: true });
         }, 1200);
@@ -56,7 +56,7 @@ export default function VerifyEmailConfirmPage() {
     <>
       <PageMeta
         title="Confirm email"
-        description="Confirming your NovaCart email address."
+        description="Confirming your Sparquill Shop email address."
       />
 
       <motion.div
@@ -66,7 +66,7 @@ export default function VerifyEmailConfirmPage() {
         transition={{ duration: 0.35, ease: 'easeOut' }}
       >
         <div className={styles.header}>
-          <Typography.Title level={2} className={styles.title}>
+          <Typography.Title level={1} className={styles.title}>
             {status === 'success' ? 'Email verified' : 'Confirming email'}
           </Typography.Title>
           <p className={styles.subtitle}>

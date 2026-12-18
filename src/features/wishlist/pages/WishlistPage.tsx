@@ -24,7 +24,7 @@ export default function WishlistPage() {
     <>
       <PageMeta
         title="Wishlist"
-        description="Items you have saved for later at NovaCart."
+        description="Items you have saved for later at Sparquill Shop."
       />
 
       <div className="container section">

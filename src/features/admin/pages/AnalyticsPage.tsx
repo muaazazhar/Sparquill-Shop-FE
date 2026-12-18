@@ -2,7 +2,7 @@ import { Skeleton, Progress, Table } from 'antd';
 import type { ColumnsType } from 'antd/es/table';
 import {
   DollarOutlined,
-  PercentageOutlined,
+  UnorderedListOutlined,
   ShoppingCartOutlined,
   TeamOutlined,
 } from '@ant-design/icons';
@@ -16,7 +16,6 @@ import { PageMeta } from '@/shared/components/seo/PageMeta';
 import {
   formatCurrency,
   formatNumber,
-  formatPercent,
 } from '@/shared/utils/format';
 import styles from './adminPages.module.scss';
 
@@ -57,7 +56,7 @@ export default function AnalyticsPage() {
       <>
         <PageMeta
           title="Analytics"
-          description="Sales and traffic analytics for NovaCart."
+          description="Sales and traffic analytics for Sparquill Shop."
         />
         <ErrorState onRetry={() => void refetch()} />
       </>
@@ -68,7 +67,7 @@ export default function AnalyticsPage() {
     <>
       <PageMeta
         title="Analytics"
-        description="Sales and traffic analytics for NovaCart."
+        description="Sales and traffic analytics for Sparquill Shop."
       />
 
       <motion.div
@@ -78,7 +77,6 @@ export default function AnalyticsPage() {
         transition={{ duration: 0.35, ease: [0.22, 1, 0.36, 1] }}
       >
         <PageHeader
-          eyebrow="Insights"
           title="Analytics"
           description="Track revenue trends, top performers, and traffic sources across your store."
         />
@@ -115,10 +113,10 @@ export default function AnalyticsPage() {
               icon={<TeamOutlined />}
             />
             <StatCard
-              label="Conversion rate"
-              value={formatPercent(data.conversionRate)}
+              label="Orders per customer"
+              value={(data.conversionRate / 100).toFixed(1)}
               change={data.conversionChange}
-              icon={<PercentageOutlined />}
+              icon={<UnorderedListOutlined />}
             />
           </div>
         ) : null}
@@ -191,7 +189,7 @@ export default function AnalyticsPage() {
                     <Progress
                       percent={source.share}
                       showInfo={false}
-                      strokeColor="#0F766E"
+                      strokeColor="#0F7A5F"
                       trailColor="var(--nc-border)"
                       size="small"
                     />

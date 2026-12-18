@@ -14,7 +14,7 @@ export default function ServerErrorPage({ onRetry }: ServerErrorPageProps) {
     <>
       <PageMeta
         title="Something went wrong"
-        description="NovaCart encountered an unexpected error."
+        description="Sparquill Shop encountered an unexpected error."
       />
 
       <div className={`container section ${styles.page}`}>

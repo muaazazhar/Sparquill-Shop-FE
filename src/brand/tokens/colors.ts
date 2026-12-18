@@ -1,58 +1,58 @@
 /**
- * Novalith Labs color palette — single source of truth.
+ * Sparquill color palette: the single source of truth.
  * Do not hardcode these hex values in components; use tokens / CSS vars.
  */
 
 export const palette = {
-  primary: '#2563EB',
-  primaryHover: '#1D4ED8',
-  primaryActive: '#1E40AF',
-  primarySoft: 'rgba(37, 99, 235, 0.10)',
+  primary: '#0F7A5F',
+  primaryHover: '#0B6650',
+  primaryActive: '#08523F',
+  primarySoft: 'rgba(15, 122, 95, 0.10)',
 
-  secondary: '#7C3AED',
-  secondaryHover: '#6D28D9',
-  secondarySoft: 'rgba(124, 58, 237, 0.10)',
+  secondary: '#52615A',
+  secondaryHover: '#3F4C46',
+  secondarySoft: 'rgba(82, 97, 90, 0.10)',
 
-  accent: '#06B6D4',
-  accentHover: '#0891B2',
-  accentSoft: 'rgba(6, 182, 212, 0.12)',
+  accent: '#1F6F8B',
+  accentHover: '#185A72',
+  accentSoft: 'rgba(31, 111, 139, 0.12)',
 
-  success: '#10B981',
-  successSoft: 'rgba(16, 185, 129, 0.12)',
+  success: '#2E8540',
+  successSoft: 'rgba(46, 133, 64, 0.12)',
 
-  warning: '#F59E0B',
-  warningSoft: 'rgba(245, 158, 11, 0.12)',
+  warning: '#B7791F',
+  warningSoft: 'rgba(183, 121, 31, 0.12)',
 
-  danger: '#EF4444',
-  dangerSoft: 'rgba(239, 68, 68, 0.12)',
+  danger: '#C8372D',
+  dangerSoft: 'rgba(200, 55, 45, 0.12)',
 
-  background: '#F8FAFC',
-  backgroundDark: '#0F172A',
+  background: '#F7F6F2',
+  backgroundDark: '#16191D',
 
   surface: '#FFFFFF',
-  surfaceDark: '#1E293B',
+  surfaceDark: '#1F2328',
   surfaceElevatedLight: 'rgba(255, 255, 255, 0.78)',
-  surfaceElevatedDark: 'rgba(30, 41, 59, 0.82)',
+  surfaceElevatedDark: 'rgba(31, 35, 40, 0.82)',
 
-  border: '#E2E8F0',
-  borderDark: '#334155',
-  borderSubtle: '#F1F5F9',
-  borderSubtleDark: '#1E293B',
+  border: '#E3E1DB',
+  borderDark: '#353b43',
+  borderSubtle: '#F0EEEA',
+  borderSubtleDark: '#1F2328',
 
-  textPrimary: '#0F172A',
-  textSecondary: '#64748B',
-  textPrimaryDark: '#F8FAFC',
-  textSecondaryDark: '#94A3B8',
+  textPrimary: '#16191D',
+  textSecondary: '#5F6368',
+  textPrimaryDark: '#F7F6F2',
+  textSecondaryDark: '#A0A7AF',
   textInverse: '#FFFFFF',
 
   glassBorderLight: 'rgba(255, 255, 255, 0.55)',
   glassBorderDark: 'rgba(255, 255, 255, 0.08)',
 
-  focusRing: 'rgba(37, 99, 235, 0.45)',
-  focusRingDark: 'rgba(96, 165, 250, 0.45)',
+  focusRing: 'rgba(15, 122, 95, 0.45)',
+  focusRingDark: 'rgba(79, 209, 171, 0.45)',
 
-  heroGlow: 'rgba(37, 99, 235, 0.14)',
-  heroGlowDark: 'rgba(96, 165, 250, 0.14)',
+  heroGlow: 'transparent',
+  heroGlowDark: 'transparent',
 } as const;
 
 export type PaletteKey = keyof typeof palette;

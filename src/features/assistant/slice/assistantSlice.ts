@@ -2,7 +2,7 @@ import { createSlice, type PayloadAction } from '@reduxjs/toolkit';
 import type { ChatMessage, Conversation } from '../types';
 import { createId, titleFromMessage } from '../utils/generateReply';
 
-const STORAGE_KEY = 'novacart.assistant.conversations';
+const STORAGE_KEY = 'sparquill-shop.assistant.conversations';
 
 interface AssistantState {
   isOpen: boolean;

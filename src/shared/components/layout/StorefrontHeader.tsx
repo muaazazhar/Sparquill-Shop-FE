@@ -98,8 +98,8 @@ export function StorefrontHeader() {
   return (
     <header className={styles.header}>
       <div className={styles.inner}>
-        <Link to={ROUTES.home} className={styles.logo} aria-label="NovaCart home">
-          <BrandLogo product="novacart" withWordmark size={28} />
+        <Link to={ROUTES.home} className={styles.logo} aria-label="Sparquill Shop home">
+          <BrandLogo product="shop" withWordmark size={28} />
         </Link>
 
         <nav className={styles.nav} aria-label="Primary">
@@ -114,14 +114,16 @@ export function StorefrontHeader() {
             onClick={() => navigate(ROUTES.search)}
           />
 
-          <Badge count={wishlistCount} size="small" offset={[-2, 2]}>
-            <Button
-              type="text"
-              aria-label="Wishlist"
-              icon={<HeartOutlined />}
-              onClick={() => navigate(ROUTES.wishlist)}
-            />
-          </Badge>
+          <span className={styles.desktopOnly}>
+            <Badge count={wishlistCount} size="small" offset={[-2, 2]}>
+              <Button
+                type="text"
+                aria-label="Wishlist"
+                icon={<HeartOutlined />}
+                onClick={() => navigate(ROUTES.wishlist)}
+              />
+            </Badge>
+          </span>
 
           <span className={styles.badgeWrap}>
             <Badge count={cartCount} size="small" offset={[-2, 2]}>
@@ -145,7 +147,9 @@ export function StorefrontHeader() {
             </span>
           )}
 
-          <ThemeToggle />
+          <span className={styles.desktopOnly}>
+            <ThemeToggle />
+          </span>
 
           <Dropdown menu={{ items: userMenuItems }} trigger={['click']} placement="bottomRight">
             {user ? (
@@ -180,6 +184,13 @@ export function StorefrontHeader() {
       >
         <div className={styles.drawerNav}>{renderNavLinks(closeDrawer)}</div>
         <div className={styles.drawerActions}>
+          <div className={styles.drawerRow}>
+            Light or dark theme
+            <ThemeToggle />
+          </div>
+          <Button block icon={<HeartOutlined />} onClick={() => { closeDrawer(); navigate(ROUTES.wishlist); }}>
+            Wishlist{wishlistCount ? ` (${wishlistCount})` : ''}
+          </Button>
           {isAuthenticated && (
             <Button block icon={<BellOutlined />} onClick={() => { closeDrawer(); navigate(ROUTES.notifications); }}>
               Notifications

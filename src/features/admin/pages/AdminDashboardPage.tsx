@@ -132,7 +132,7 @@ export default function AdminDashboardPage() {
       <>
         <PageMeta
           title="Dashboard"
-          description="NovaCart admin dashboard overview."
+          description="Sparquill Shop admin dashboard overview."
         />
         <ErrorState onRetry={handleRetry} />
       </>
@@ -143,7 +143,7 @@ export default function AdminDashboardPage() {
     <>
       <PageMeta
         title="Dashboard"
-        description="NovaCart admin dashboard overview."
+        description="Sparquill Shop admin dashboard overview."
       />
 
       <motion.div
@@ -153,7 +153,6 @@ export default function AdminDashboardPage() {
         transition={{ duration: 0.35, ease: [0.22, 1, 0.36, 1] }}
       >
         <PageHeader
-          eyebrow="Overview"
           title="Dashboard"
           description="Monitor store performance, recent orders, and inventory alerts at a glance."
         />
@@ -174,37 +173,31 @@ export default function AdminDashboardPage() {
             <StatCard
               label="Total revenue"
               value={formatCurrency(stats.totalRevenue)}
-              change={0}
               icon={<BarChartOutlined />}
             />
             <StatCard
               label="Total orders"
               value={formatNumber(stats.totalOrders)}
-              change={0}
               icon={<UnorderedListOutlined />}
             />
             <StatCard
               label="Customers"
               value={formatNumber(stats.totalCustomers)}
-              change={0}
               icon={<TeamOutlined />}
             />
             <StatCard
               label="Products"
               value={formatNumber(stats.totalProducts)}
-              change={0}
               icon={<ShoppingOutlined />}
             />
             <StatCard
               label="Pending orders"
               value={formatNumber(stats.pendingOrders)}
-              change={0}
               icon={<InboxOutlined />}
             />
             <StatCard
               label="Low stock items"
               value={formatNumber(stats.lowStockProducts)}
-              change={0}
               icon={<WarningOutlined />}
             />
           </div>

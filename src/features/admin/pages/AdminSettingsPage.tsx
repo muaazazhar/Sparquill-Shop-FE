@@ -14,11 +14,11 @@ import { ThemeToggle } from '@/shared/components/ui/ThemeToggle';
 import { STORAGE_KEYS } from '@/shared/constants';
 import styles from './adminPages.module.scss';
 
-const SETTINGS_KEY = 'novacart.adminSettings';
+const SETTINGS_KEY = 'sparquill-shop.adminSettings';
 
 const DEFAULT_SETTINGS: AdminSettingsValues = {
-  storeName: 'NovaCart',
-  supportEmail: 'support@novacart.app',
+  storeName: 'Sparquill Shop',
+  supportEmail: 'admin@sparquill.com',
   currency: 'USD',
   taxRate: 8,
   shippingFlatRate: 9.99,
@@ -66,7 +66,7 @@ export default function AdminSettingsPage() {
     <>
       <PageMeta
         title="Settings"
-        description="Configure NovaCart store settings and preferences."
+        description="Configure Sparquill Shop store settings and preferences."
       />
 
       <motion.div
@@ -76,7 +76,6 @@ export default function AdminSettingsPage() {
         transition={{ duration: 0.35, ease: [0.22, 1, 0.36, 1] }}
       >
         <PageHeader
-          eyebrow="Configuration"
           title="Settings"
           description="Manage store details, regional defaults, and local preferences."
         />
@@ -225,7 +224,7 @@ export default function AdminSettingsPage() {
               <ThemeToggle />
             </div>
             <p className={styles.themeNote}>
-              Light and dark modes use NovaCart&apos;s teal accent palette. Your
+              Light and dark modes use the Sparquill colours. Your
               choice persists in local storage and applies across the storefront
               and admin panel.
             </p>

@@ -59,7 +59,7 @@ export default function VerifyEmailPendingPage() {
     <>
       <PageMeta
         title="Verify your email"
-        description="Confirm your NovaCart email address to activate your account."
+        description="Confirm your Sparquill Shop email address to activate your account."
       />
 
       <motion.div
@@ -69,7 +69,7 @@ export default function VerifyEmailPendingPage() {
         transition={{ duration: 0.35, ease: 'easeOut' }}
       >
         <div className={styles.header}>
-          <Typography.Title level={2} className={styles.title}>
+          <Typography.Title level={1} className={styles.title}>
             Verify your email
           </Typography.Title>
           <p className={styles.subtitle}>

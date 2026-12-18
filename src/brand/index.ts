@@ -28,16 +28,10 @@ export {
 
 export { lightTheme, darkTheme } from './theme/antd';
 
-export {
-  BrandLogo,
-  NovalithMark,
-  NovaCartMark,
-  NovaFlowMark,
-  NovaHireMark,
-} from './logos/BrandLogo';
+export { BrandLogo } from './logos/BrandLogo';
+export { ProductMark } from './logos/ProductMark';
 export { LoadingLogo } from './components/LoadingLogo';
 export { BrandKitPreview } from './components/BrandKitPreview';
 export { ICON_DEFAULTS } from './icons';
-export { MARK } from './logos/markShared';
-export type { MarkProps } from './logos/markShared';
+export type { MarkProps } from './logos/ProductMark';
 export type { ThemeMode } from './tokens';

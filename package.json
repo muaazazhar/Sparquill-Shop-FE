@@ -1,9 +1,9 @@
 {
-  "name": "novacart-fe",
+  "name": "sparquill-shop-fe",
   "private": true,
   "version": "1.0.0",
   "type": "module",
-  "description": "NovaCart — premium React eCommerce storefront and admin dashboard",
+  "description": "Sparquill Shop web app: storefront and admin dashboard",
   "scripts": {
     "start": "vite",
     "dev": "vite",

@@ -1,13 +1,9 @@
 import type { ProductId } from '../identity';
 import { BrandLogo } from '../logos/BrandLogo';
-import { NovalithMark } from '../logos/NovalithMark';
-import { NovaCartMark } from '../logos/NovaCartMark';
-import { NovaFlowMark } from '../logos/NovaFlowMark';
-import { NovaHireMark } from '../logos/NovaHireMark';
 import { palette } from '../tokens/colors';
 import styles from './BrandKitPreview.module.scss';
 
-const PRODUCTS: ProductId[] = ['novalith', 'novacart', 'novaflow', 'novahire'];
+const PRODUCTS: ProductId[] = ['sparquill', 'talent', 'stock', 'shop', 'market'];
 
 const SWATCHES: Array<{ name: string; value: string }> = [
   { name: 'Primary', value: palette.primary },
@@ -29,11 +25,11 @@ const SWATCHES: Array<{ name: string; value: string }> = [
  */
 export function BrandKitPreview() {
   return (
-    <section className={styles.kit} aria-label="Novalith Labs brand kit">
+    <section className={styles.kit} aria-label="Sparquill brand kit">
       <header className={styles.header}>
-        <BrandLogo product="novalith" withWordmark size={36} />
+        <BrandLogo product="sparquill" withWordmark size={36} />
         <p className={styles.subtitle}>
-          Shared identity for NovaCart, NovaFlow, and NovaHire
+          Shared identity for Talent, Stock, Shop and Market
         </p>
       </header>
 
@@ -42,11 +38,7 @@ export function BrandKitPreview() {
           <article key={product} className={styles.card}>
             <BrandLogo product={product} withWordmark size={32} />
             <div className={styles.marks}>
-              {product === 'novalith' ? <NovalithMark size={40} /> : null}
-              {product === 'novacart' ? <NovaCartMark size={40} /> : null}
-              {product === 'novaflow' ? <NovaFlowMark size={40} /> : null}
-              {product === 'novahire' ? <NovaHireMark size={40} /> : null}
-              <BrandLogo product={product} size={40} color={palette.primary} />
+              <BrandLogo product={product} size={40} />
             </div>
           </article>
         ))}

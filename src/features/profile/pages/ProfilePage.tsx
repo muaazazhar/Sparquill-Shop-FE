@@ -80,7 +80,7 @@ export default function ProfilePage() {
     <>
       <PageMeta
         title="Profile"
-        description="Manage your NovaCart account details and saved addresses."
+        description="Manage your Sparquill Shop account details and saved addresses."
       />
 
       <div className="container section">

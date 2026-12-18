@@ -233,7 +233,7 @@ export default function AdminCouponsPage() {
   if (isError && !isLoading) {
     return (
       <>
-        <PageMeta title="Coupons" description="Manage NovaCart discount codes." />
+        <PageMeta title="Coupons" description="Manage Sparquill Shop discount codes." />
         <ErrorState onRetry={() => void refetch()} />
       </>
     );
@@ -241,7 +241,7 @@ export default function AdminCouponsPage() {
 
   return (
     <>
-      <PageMeta title="Coupons" description="Manage NovaCart discount codes." />
+      <PageMeta title="Coupons" description="Manage Sparquill Shop discount codes." />
 
       <motion.div
         className={styles.page}
@@ -250,7 +250,6 @@ export default function AdminCouponsPage() {
         transition={{ duration: 0.35, ease: [0.22, 1, 0.36, 1] }}
       >
         <PageHeader
-          eyebrow="Promotions"
           title="Coupons"
           description="Create and manage discount codes for your storefront."
           actions={

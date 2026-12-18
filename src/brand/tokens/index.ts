@@ -72,7 +72,7 @@ const lightCore: CssVarMap = {
   '--nl-radius-sm': radius.sm,
   '--nl-radius-md': radius.md,
   '--nl-radius-lg': radius.lg,
-  '--nl-selection-bg': 'rgba(37, 99, 235, 0.16)',
+  '--nl-selection-bg': 'rgba(15, 122, 95, 0.16)',
   '--nl-selection-fg': palette.textPrimary,
   '--nl-focus-ring': palette.focusRing,
 };
@@ -84,22 +84,22 @@ const darkCore: CssVarMap = {
   '--nl-ink': palette.textPrimaryDark,
   '--nl-muted': palette.textSecondaryDark,
   '--nl-border': palette.borderDark,
-  '--nl-primary': '#60A5FA',
-  '--nl-primary-hover': '#93C5FD',
-  '--nl-primary-soft': 'rgba(96, 165, 250, 0.14)',
-  '--nl-secondary': '#A78BFA',
-  '--nl-accent': '#22D3EE',
-  '--nl-success': '#34D399',
-  '--nl-warning': '#FBBF24',
-  '--nl-danger': '#F87171',
+  '--nl-primary': '#4FD1AB',
+  '--nl-primary-hover': '#7BE0C2',
+  '--nl-primary-soft': 'rgba(79, 209, 171, 0.14)',
+  '--nl-secondary': '#A9B8B0',
+  '--nl-accent': '#7CC0D8',
+  '--nl-success': '#6CC47C',
+  '--nl-warning': '#E3B04B',
+  '--nl-danger': '#EE8277',
   '--nl-hero-glow': palette.heroGlowDark,
   '--nl-glass-border': palette.glassBorderDark,
   '--nl-shadow': shadows.dark.md,
   '--nl-shadow-md': shadows.dark.md,
   '--nl-shadow-lg': shadows.dark.lg,
-  '--nl-error-soft': 'rgba(248, 113, 113, 0.14)',
-  '--nl-success-soft': 'rgba(52, 211, 153, 0.14)',
-  '--nl-danger-soft': 'rgba(248, 113, 113, 0.14)',
+  '--nl-error-soft': 'rgba(238, 130, 119, 0.14)',
+  '--nl-success-soft': 'rgba(108, 196, 124, 0.14)',
+  '--nl-danger-soft': 'rgba(238, 130, 119, 0.14)',
   '--nl-heading-font': fontFamilies.heading,
   '--nl-body-font': fontFamilies.body,
   '--nl-mono-font': fontFamilies.mono,
@@ -107,7 +107,7 @@ const darkCore: CssVarMap = {
   '--nl-radius-sm': radius.sm,
   '--nl-radius-md': radius.md,
   '--nl-radius-lg': radius.lg,
-  '--nl-selection-bg': 'rgba(96, 165, 250, 0.22)',
+  '--nl-selection-bg': 'rgba(79, 209, 171, 0.22)',
   '--nl-selection-fg': palette.textPrimaryDark,
   '--nl-focus-ring': palette.focusRingDark,
 };
@@ -127,7 +127,7 @@ function withProductAliases(vars: CssVarMap): CssVarMap {
 
 /**
  * CSS custom properties applied to :root / [data-theme].
- * `--nl-*` is canonical across Novalith products.
+ * `--nl-*` is canonical across Sparquill products.
  */
 export const cssVariables = {
   light: withProductAliases(lightCore),

@@ -76,7 +76,7 @@ export default function LoginPage() {
     <>
       <PageMeta
         title="Sign in"
-        description="Sign in to your NovaCart account to track orders and manage your profile."
+        description="Sign in to your Sparquill Shop account to track orders and manage your profile."
       />
 
       <motion.div
@@ -86,7 +86,7 @@ export default function LoginPage() {
         transition={{ duration: 0.35, ease: 'easeOut' }}
       >
         <div className={styles.header}>
-          <Typography.Title level={2} className={styles.title}>
+          <Typography.Title level={1} className={styles.title}>
             Sign in
           </Typography.Title>
           <p className={styles.subtitle}>
@@ -171,7 +171,7 @@ export default function LoginPage() {
         ) : null}
 
         <p className={styles.footerText}>
-          New to NovaCart?{' '}
+          New to Sparquill Shop?{' '}
           <Link to={ROUTES.register} className={styles.link}>
             Create an account
           </Link>

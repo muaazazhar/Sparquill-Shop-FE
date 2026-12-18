@@ -50,7 +50,7 @@ export default function AdminCategoriesPage() {
   if (isError) {
     return (
       <>
-        <PageMeta title="Categories" description="Manage NovaCart categories." />
+        <PageMeta title="Categories" description="Manage Sparquill Shop categories." />
         <ErrorState onRetry={() => void refetch()} />
       </>
     );
@@ -58,7 +58,7 @@ export default function AdminCategoriesPage() {
 
   return (
     <>
-      <PageMeta title="Categories" description="Manage NovaCart categories." />
+      <PageMeta title="Categories" description="Manage Sparquill Shop categories." />
       <motion.div
         className={styles.page}
         initial={{ opacity: 0, y: 12 }}
@@ -66,7 +66,6 @@ export default function AdminCategoriesPage() {
         transition={{ duration: 0.35 }}
       >
         <PageHeader
-          eyebrow="Catalog"
           title="Categories"
           description="Browse storefront categories backed by the catalog API."
         />

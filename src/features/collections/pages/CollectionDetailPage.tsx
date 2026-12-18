@@ -105,7 +105,7 @@ export default function CollectionDetailPage() {
             <EmptyState
               icon={<FolderOpenOutlined />}
               title="Collection is empty"
-              description="Products for this collection are being curated."
+              description="No products in this collection yet."
               ctaLabel="Browse collections"
               ctaHref={ROUTES.collections}
             />

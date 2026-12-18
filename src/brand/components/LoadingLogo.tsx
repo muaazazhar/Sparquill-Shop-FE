@@ -2,7 +2,6 @@ import { motion } from 'framer-motion';
 import { ACTIVE_PRODUCT, PRODUCTS } from '../identity';
 import type { ProductId } from '../identity';
 import { BrandLogo } from '../logos/BrandLogo';
-import { palette } from '../tokens/colors';
 
 export interface LoadingLogoProps {
   product?: ProductId;
@@ -12,7 +11,7 @@ export interface LoadingLogoProps {
 }
 
 /**
- * Branded loading state — pulsing mark + Manrope wordmark.
+ * Branded loading state — pulsing mark + Host Grotesk wordmark.
  */
 export function LoadingLogo({
   product = ACTIVE_PRODUCT,
@@ -44,7 +43,7 @@ export function LoadingLogo({
           ease: 'easeInOut',
         }}
       >
-        <BrandLogo product={product} size={size} color={palette.primary} />
+        <BrandLogo product={product} size={size} />
       </motion.div>
       <span
         style={{

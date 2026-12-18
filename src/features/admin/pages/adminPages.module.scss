@@ -185,7 +185,7 @@
 .chartBar {
   width: min(100%, 48px);
   border-radius: 8px 8px 4px 4px;
-  background: linear-gradient(180deg, var(--nc-primary) 0%, rgba(15, 118, 110, 0.55) 100%);
+  background: linear-gradient(180deg, var(--nc-primary) 0%, rgba(15, 122, 95, 0.55) 100%);
   transition: height 0.4s ease;
   min-height: 4px;
 }
@@ -242,12 +242,12 @@
 }
 
 .dangerZone {
-  border-color: rgba(220, 38, 38, 0.35);
-  background: rgba(220, 38, 38, 0.04);
+  border-color: rgba(169, 44, 35, 0.35);
+  background: rgba(169, 44, 35, 0.04);
 }
 
 .dangerTitle {
-  color: #dc2626;
+  color: #a92c23;
   margin: 0 0 0.5rem;
   font-size: 1rem;
   font-weight: 700;
@@ -310,7 +310,7 @@
 .formError {
   margin: 0.25rem 0 0;
   font-size: 0.75rem;
-  color: #dc2626;
+  color: #a92c23;
 }
 
 .kpiExtra {

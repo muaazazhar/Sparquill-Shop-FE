@@ -49,7 +49,7 @@ export default function CartPage() {
   if (!isLoading && lines.length === 0) {
     return (
       <>
-        <PageMeta title="Cart" description="Review items in your NovaCart bag." />
+        <PageMeta title="Cart" description="Review items in your Sparquill Shop bag." />
         <div className="container section">
           <PageHeader title="Your cart" />
           <EmptyState
@@ -66,7 +66,7 @@ export default function CartPage() {
 
   return (
     <>
-      <PageMeta title="Cart" description="Review items in your NovaCart bag." />
+      <PageMeta title="Cart" description="Review items in your Sparquill Shop bag." />
 
       <div className="container section">
         <PageHeader

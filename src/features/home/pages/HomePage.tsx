@@ -15,11 +15,6 @@ import { ROUTES } from '@/shared/constants';
 import { formatNumber } from '@/shared/utils/format';
 import styles from './homePage.module.scss';
 
-const fadeUp = {
-  initial: { opacity: 0, y: 24 },
-  animate: { opacity: 1, y: 0 },
-};
-
 export default function HomePage() {
   const {
     data: featuredProducts = [],
@@ -43,56 +38,46 @@ export default function HomePage() {
   } = useGetCollectionsQuery();
 
   const featuredCollection = Array.isArray(collections) ? collections[0] : undefined;
+  // The hero shows the first collection, so the teaser further down shows the second.
+  const teaserCollection = Array.isArray(collections) ? (collections[1] ?? collections[0]) : undefined;
   const topCategories = Array.isArray(categories) ? categories.slice(0, 4) : [];
 
   return (
     <>
       <PageMeta
         title="Home"
-        description="Discover curated essentials, seasonal edits, and everyday objects at NovaCart."
+        description="Clothing, home, travel and tech at Sparquill Shop, with seasonal collections."
       />
 
-      <section className={styles.heroFullBleed} aria-label="Hero">
-        <div className={styles.heroBackdrop} aria-hidden="true" />
-        <div className={styles.heroInner}>
-          <motion.span
-            className={styles.heroBrand}
-            {...fadeUp}
-            transition={{ duration: 0.5, delay: 0.05 }}
-          >
-            NovaCart · Novalith Labs
-          </motion.span>
-          <motion.h1
-            className={styles.heroTitle}
-            {...fadeUp}
-            transition={{ duration: 0.55, delay: 0.12 }}
-          >
-            Objects worth keeping.
-          </motion.h1>
-          <motion.p
-            className={styles.heroSubtitle}
-            {...fadeUp}
-            transition={{ duration: 0.55, delay: 0.2 }}
-          >
-            A calm edit of apparel, home, and travel pieces — chosen for how
-            they wear in, not how they shout.
-          </motion.p>
-          <motion.div
-            className={styles.heroActions}
-            {...fadeUp}
-            transition={{ duration: 0.55, delay: 0.28 }}
-          >
+      <section className={styles.hero}>
+        <div className={styles.heroText}>
+          <h1 className={styles.heroTitle}>Clothes, home and travel things you&apos;ll keep using</h1>
+          <p className={styles.heroSubtitle}>
+            Filter by brand, price and what&apos;s in stock. Order in a few
+            minutes and follow the delivery from your account.
+          </p>
+          <div className={styles.heroActions}>
             <Link to={ROUTES.products}>
               <Button type="primary" size="large">
-                Shop the edit
+                Shop all products
               </Button>
             </Link>
             <Link to={ROUTES.collections}>
-              <Button size="large" ghost style={{ color: '#f8fafc', borderColor: 'rgba(248,250,252,0.45)' }}>
-                Explore collections
-              </Button>
+              <Button size="large">See collections</Button>
             </Link>
-          </motion.div>
+          </div>
+        </div>
+
+        <div className={styles.heroMedia}>
+          {featuredCollection ? (
+            <Link to={ROUTES.collectionDetail(featuredCollection.slug)}>
+              <img src={featuredCollection.coverImage} alt="" className={styles.heroImage} />
+              <span className={styles.heroCaption}>
+                <strong>{featuredCollection.name}</strong>
+                <span>View the collection</span>
+              </span>
+            </Link>
+          ) : null}
         </div>
       </section>
 
@@ -172,7 +157,7 @@ export default function HomePage() {
       <div className="container section">
         {collectionsError ? (
           <ErrorState onRetry={refetchCollections} />
-        ) : collectionsLoading || !featuredCollection ? (
+        ) : collectionsLoading || !teaserCollection ? (
           <div className={styles.collectionTeaser}>
             <Skeleton.Image active style={{ width: '100%', minHeight: 280 }} />
             <div className={styles.collectionBody}>
@@ -189,21 +174,20 @@ export default function HomePage() {
           >
             <div className={styles.collectionMedia}>
               <LazyImage
-                src={featuredCollection.coverImage}
-                alt={featuredCollection.name}
+                src={teaserCollection.coverImage}
+                alt={teaserCollection.name}
                 wrapperClassName={styles.collectionImage}
                 fit="cover"
               />
             </div>
             <div className={styles.collectionBody}>
-              <p className={styles.collectionEyebrow}>Featured collection</p>
               <h2 className={`${styles.collectionTitle} display-title`}>
-                {featuredCollection.name}
+                {teaserCollection.name}
               </h2>
               <p className={styles.collectionDescription}>
-                {featuredCollection.description}
+                {teaserCollection.description}
               </p>
-              <Link to={ROUTES.collectionDetail(featuredCollection.slug)}>
+              <Link to={ROUTES.collectionDetail(teaserCollection.slug)}>
                 <Button type="primary" size="large" icon={<ArrowRightOutlined />}>
                   Shop the collection
                 </Button>

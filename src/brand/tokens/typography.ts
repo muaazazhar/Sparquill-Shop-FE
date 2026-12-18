@@ -1,7 +1,7 @@
 export const fontFamilies = {
-  heading: '"Manrope", "Segoe UI", system-ui, -apple-system, sans-serif',
-  body: '"Inter", "Segoe UI", system-ui, -apple-system, sans-serif',
-  mono: '"JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace',
+  heading: '"Host Grotesk", "Segoe UI", system-ui, -apple-system, sans-serif',
+  body: '"Host Grotesk", "Segoe UI", system-ui, -apple-system, sans-serif',
+  mono: '"Atkinson Hyperlegible Mono", ui-monospace, SFMono-Regular, Menlo, monospace',
 } as const;
 
 /** Type scale — rem */

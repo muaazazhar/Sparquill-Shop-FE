@@ -1,19 +1,19 @@
 export const shadows = {
   none: 'none',
-  xs: '0 1px 2px rgba(15, 23, 42, 0.04)',
-  sm: '0 1px 2px rgba(15, 23, 42, 0.04), 0 4px 12px rgba(15, 23, 42, 0.04)',
-  md: '0 2px 8px rgba(15, 23, 42, 0.06), 0 12px 28px rgba(15, 23, 42, 0.06)',
-  lg: '0 8px 24px rgba(15, 23, 42, 0.08), 0 24px 48px rgba(15, 23, 42, 0.08)',
-  xl: '0 16px 40px rgba(15, 23, 42, 0.10), 0 32px 64px rgba(15, 23, 42, 0.10)',
-  focus: '0 0 0 3px rgba(37, 99, 235, 0.35)',
-  primary: '0 8px 20px rgba(37, 99, 235, 0.28)',
+  xs: '0 1px 2px rgba(22, 25, 29, 0.04)',
+  sm: '0 1px 2px rgba(22, 25, 29, 0.04), 0 4px 12px rgba(22, 25, 29, 0.04)',
+  md: '0 2px 8px rgba(22, 25, 29, 0.06), 0 12px 28px rgba(22, 25, 29, 0.06)',
+  lg: '0 8px 24px rgba(22, 25, 29, 0.08), 0 24px 48px rgba(22, 25, 29, 0.08)',
+  xl: '0 16px 40px rgba(22, 25, 29, 0.10), 0 32px 64px rgba(22, 25, 29, 0.10)',
+  focus: '0 0 0 3px rgba(15, 122, 95, 0.35)',
+  primary: 'none',
   dark: {
     xs: '0 1px 2px rgba(0, 0, 0, 0.35)',
     sm: '0 1px 2px rgba(0, 0, 0, 0.35), 0 8px 20px rgba(0, 0, 0, 0.28)',
     md: '0 4px 16px rgba(0, 0, 0, 0.35), 0 16px 36px rgba(0, 0, 0, 0.35)',
     lg: '0 12px 32px rgba(0, 0, 0, 0.4), 0 28px 56px rgba(0, 0, 0, 0.4)',
-    focus: '0 0 0 3px rgba(96, 165, 250, 0.4)',
-    primary: '0 8px 24px rgba(37, 99, 235, 0.35)',
+    focus: '0 0 0 3px rgba(79, 209, 171, 0.4)',
+    primary: 'none',
   },
 } as const;
 

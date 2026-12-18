@@ -21,7 +21,7 @@ const sharedToken = {
 };
 
 /**
- * Light Ant Design theme — Novalith Labs
+ * Light Ant Design theme — Sparquill
  */
 export const lightTheme: ThemeConfig = {
   token: {
@@ -72,9 +72,9 @@ export const lightTheme: ThemeConfig = {
       paddingContentHorizontalLG: 28,
     },
     Table: {
-      headerBg: '#F1F5F9',
+      headerBg: '#F0EEEA',
       headerColor: palette.textSecondary,
-      rowHoverBg: 'rgba(37, 99, 235, 0.04)',
+      rowHoverBg: 'rgba(15, 122, 95, 0.04)',
       borderColor: palette.border,
       borderRadius: 12,
     },
@@ -88,6 +88,8 @@ export const lightTheme: ThemeConfig = {
       itemBorderRadius: 10,
       itemMarginInline: 8,
       itemHeight: 40,
+      itemSelectedBg: '#E3F1EC',
+      itemSelectedColor: palette.primaryActive,
     },
     Layout: {
       headerBg: palette.surfaceElevatedLight,
@@ -109,33 +111,34 @@ export const lightTheme: ThemeConfig = {
 };
 
 /**
- * Dark Ant Design theme — Novalith Labs
+ * Dark Ant Design theme — Sparquill
  */
 export const darkTheme: ThemeConfig = {
   token: {
     ...sharedToken,
-    colorPrimary: '#60A5FA',
-    colorInfo: '#22D3EE',
-    colorSuccess: '#34D399',
-    colorWarning: '#FBBF24',
-    colorError: '#F87171',
+    colorPrimary: '#4FD1AB',
+    colorInfo: '#7CC0D8',
+    colorSuccess: '#6CC47C',
+    colorWarning: '#E3B04B',
+    colorError: '#EE8277',
     colorTextBase: palette.textPrimaryDark,
     colorTextSecondary: palette.textSecondaryDark,
     colorBgBase: palette.surfaceDark,
     colorBgContainer: palette.surfaceDark,
     colorBgLayout: palette.backgroundDark,
-    colorBgElevated: '#243247',
+    colorBgElevated: '#272c32',
     colorBorder: palette.borderDark,
-    colorBorderSecondary: '#1E293B',
+    colorBorderSecondary: '#1F2328',
     boxShadow: shadows.dark.sm,
     boxShadowSecondary: shadows.dark.md,
-    colorLink: '#60A5FA',
-    colorLinkHover: '#93C5FD',
+    colorLink: '#4FD1AB',
+    colorLinkHover: '#7BE0C2',
   },
   components: {
     Button: {
       fontWeight: 600,
       primaryShadow: shadows.dark.primary,
+      primaryColor: palette.backgroundDark,
       borderRadius: 10,
     },
     Card: {
@@ -144,8 +147,8 @@ export const darkTheme: ThemeConfig = {
       borderRadiusLG: 16,
     },
     Input: {
-      activeBorderColor: '#60A5FA',
-      hoverBorderColor: '#93C5FD',
+      activeBorderColor: '#4FD1AB',
+      hoverBorderColor: '#7BE0C2',
       borderRadius: 10,
     },
     Modal: {
@@ -154,10 +157,10 @@ export const darkTheme: ThemeConfig = {
       borderRadiusLG: 16,
     },
     Table: {
-      headerBg: '#243247',
+      headerBg: '#272c32',
       colorBgContainer: palette.surfaceDark,
       borderColor: palette.borderDark,
-      rowHoverBg: 'rgba(96, 165, 250, 0.06)',
+      rowHoverBg: 'rgba(79, 209, 171, 0.06)',
     },
     Layout: {
       headerBg: palette.surfaceElevatedDark,
@@ -166,11 +169,15 @@ export const darkTheme: ThemeConfig = {
     },
     Menu: {
       itemBorderRadius: 10,
+      itemMarginInline: 8,
+      itemHeight: 40,
+      itemSelectedBg: 'rgba(79, 209, 171, 0.14)',
+      itemSelectedColor: '#4FD1AB',
       darkItemBg: palette.surfaceDark,
       darkSubMenuItemBg: palette.surfaceDark,
     },
     Notification: {
-      colorBgElevated: '#243247',
+      colorBgElevated: '#272c32',
     },
   },
 };

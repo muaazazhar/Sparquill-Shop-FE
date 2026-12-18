@@ -16,7 +16,7 @@ export default function BrandsPage() {
     <>
       <PageMeta
         title="Brands"
-        description="Shop NovaCart by brand — independent labels and studio partners."
+        description="Browse Sparquill Shop by brand."
       />
 
       <div className="container section">

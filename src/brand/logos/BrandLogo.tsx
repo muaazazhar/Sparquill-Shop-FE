@@ -1,25 +1,15 @@
 import type { CSSProperties } from 'react';
 import { ACTIVE_PRODUCT, PRODUCTS } from '../identity';
 import type { ProductId } from '../identity';
-import { NovaCartMark } from './NovaCartMark';
-import { NovaFlowMark } from './NovaFlowMark';
-import { NovaHireMark } from './NovaHireMark';
-import { NovalithMark } from './NovalithMark';
-import type { MarkProps } from './markShared';
-
-const MARKS = {
-  novalith: NovalithMark,
-  novacart: NovaCartMark,
-  novaflow: NovaFlowMark,
-  novahire: NovaHireMark,
-} as const;
+import { ProductMark } from './ProductMark';
+import type { MarkProps } from './ProductMark';
 
 export interface BrandLogoProps extends MarkProps {
   product?: ProductId;
+  /** Wordmark colour; the mark itself is always Sparquill green */
+  color?: string;
   /** Show product wordmark beside the mark */
   withWordmark?: boolean;
-  /** Optional secondary line under the wordmark */
-  withCompany?: boolean;
   gap?: number;
   style?: CSSProperties;
 }
@@ -27,7 +17,6 @@ export interface BrandLogoProps extends MarkProps {
 export function BrandLogo({
   product = ACTIVE_PRODUCT,
   withWordmark = false,
-  withCompany = false,
   size = 28,
   color = 'currentColor',
   gap = 10,
@@ -35,15 +24,14 @@ export function BrandLogo({
   style,
   ...markProps
 }: BrandLogoProps) {
-  const Mark = MARKS[product];
   const identity = PRODUCTS[product];
   const markSize = typeof size === 'number' ? size : 28;
 
   if (!withWordmark) {
     return (
-      <Mark
+      <ProductMark
+        product={product}
         size={size}
-        color={color}
         title={identity.name}
         className={className}
         {...markProps}
@@ -62,9 +50,9 @@ export function BrandLogo({
         ...style,
       }}
     >
-      <Mark
+      <ProductMark
+        product={product}
         size={markSize}
-        color={color}
         title={identity.name}
         aria-hidden="true"
       />
@@ -72,7 +60,7 @@ export function BrandLogo({
         <span
           style={{
             fontFamily: 'var(--nl-heading-font)',
-            fontWeight: 700,
+            fontWeight: 600,
             fontSize: Math.max(14, markSize * 0.55),
             letterSpacing: '-0.02em',
             color: 'inherit',
@@ -80,27 +68,7 @@ export function BrandLogo({
         >
           {identity.name}
         </span>
-        {withCompany && product !== 'novalith' ? (
-          <span
-            style={{
-              fontFamily: 'var(--nl-body-font)',
-              fontSize: Math.max(10, markSize * 0.32),
-              fontWeight: 500,
-              color: 'var(--nl-muted)',
-              marginTop: 2,
-            }}
-          >
-            by Novalith Labs
-          </span>
-        ) : null}
       </span>
     </span>
   );
 }
-
-export {
-  NovalithMark,
-  NovaCartMark,
-  NovaFlowMark,
-  NovaHireMark,
-};

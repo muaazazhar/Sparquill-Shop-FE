@@ -72,12 +72,12 @@
   font-size: 0.8125rem;
   font-weight: 600;
   background: var(--nc-success-soft);
-  color: #059669;
+  color: #2E8540;
 }
 
 .stockBadgeOut {
   background: var(--nc-error-soft);
-  color: #dc2626;
+  color: #a92c23;
 }
 
 .description {
@@ -103,8 +103,6 @@
   font-size: 0.8125rem;
   font-weight: 700;
   color: var(--nc-muted);
-  text-transform: uppercase;
-  letter-spacing: 0.05em;
 }
 
 .related {

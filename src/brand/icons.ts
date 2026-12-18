@@ -1,5 +1,5 @@
 /**
- * Lucide iconography defaults for Novalith products.
+ * Lucide iconography defaults for Sparquill products.
  * Import icons from 'lucide-react' and pass ICON_DEFAULTS for consistency.
  */
 export const ICON_DEFAULTS = {

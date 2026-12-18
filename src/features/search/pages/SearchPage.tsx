@@ -77,7 +77,7 @@ export default function SearchPage() {
     <>
       <PageMeta
         title={query ? `Search: ${query}` : 'Search'}
-        description="Search the NovaCart catalog."
+        description="Search the Sparquill Shop catalog."
       />
 
       <div className="container section">

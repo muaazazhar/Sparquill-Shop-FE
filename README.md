@@ -1,11 +1,11 @@
-# NovaCart
+# Sparquill Shop
 
 Premium React storefront and admin console for a modern eCommerce brand. Built for portfolio demos and production deployment on Vercel.
 
 ## Stack
 
 - React 19 + Vite + TypeScript
-- Ant Design v5 (Novalith Labs theme)
+- Ant Design v5 (Sparquill theme)
 - Redux Toolkit + RTK Query
 - React Router
 - React Hook Form + Zod
@@ -45,9 +45,9 @@ These credentials work only when `VITE_USE_MOCK` is not `false`. They are not se
 
 | Role | Email | Password |
 |------|-------|----------|
-| Customer | `alex@novacart.app` | `NovaCart123!` |
-| Admin | `admin@novacart.app` | `NovaCart123!` |
-| Manager | `sam@novacart.app` | `NovaCart123!` |
+| Customer | `alex@shop.sparquill.com` | `Admin@123456` |
+| Admin | `admin@shop.sparquill.com` | `Admin@123456` |
+| Manager | `sam@shop.sparquill.com` | `Admin@123456` |
 
 Mock mode is on by default locally (`VITE_USE_MOCK` unset or `true`). Production uses the real API (`VITE_USE_MOCK=false`).
 
@@ -77,7 +77,7 @@ npm run lint      # oxlint
 ```
 src/
   app/                 # store, router, providers, base API
-  brand/               # Novalith Labs identity, tokens, logos, themes
+  brand/               # Sparquill identity, tokens, logos, themes
   features/            # feature modules (auth, catalog, cart, admin, …)
   shared/              # UI, hooks, types, utils, constants
   theme/               # re-exports from @/brand (compat)
@@ -85,9 +85,9 @@ src/
   styles/              # global SCSS
 ```
 
-## Novalith Labs brand system
+## Sparquill brand system
 
-Shared across NovaCart, NovaFlow, and NovaHire.
+Shared across Sparquill Shop, Sparquill Stock, and Sparquill Talent.
 
 | Asset | Location |
 |-------|----------|
@@ -102,7 +102,7 @@ Shared across NovaCart, NovaFlow, and NovaHire.
 import { BrandLogo, LoadingLogo, palette, lightTheme } from '@/brand';
 ```
 
-Typography: Manrope · Inter · JetBrains Mono. Primary: `#2563EB`.
+Typography: Host Grotesk · Inter · Atkinson Hyperlegible Mono. Primary: `#0F7A5F`.
 Full brief: `src/brand/BRAND.md`.
 
 
@@ -149,7 +149,7 @@ When `VITE_USE_MOCK=true`, replies stream locally from the catalog mock. Convers
 
 - Display: Instrument Serif
 - UI: Plus Jakarta Sans
-- Primary: `#0F766E` (teal)
+- Primary: `#0F7A5F` (teal)
 - Surfaces use soft mist backgrounds, glass headers, and motion on key transitions
 - CSS variables switch with `data-theme="light|dark"`
 

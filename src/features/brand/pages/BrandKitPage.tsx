@@ -7,7 +7,7 @@ export default function BrandKitPage() {
     <>
       <PageMeta
         title="Brand kit"
-        description="Novalith Labs shared brand system — logos, color, and product marks."
+        description="Sparquill logos, colours and product marks."
       />
       <BrandKitPreview />
     </>

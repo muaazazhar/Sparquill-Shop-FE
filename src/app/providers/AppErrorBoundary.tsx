@@ -17,7 +17,7 @@ export class AppErrorBoundary extends Component<Props, State> {
   }
 
   componentDidCatch(error: Error, info: ErrorInfo) {
-    console.error('NovaCart render error:', error, info.componentStack);
+    console.error('Sparquill Shop render error:', error, info.componentStack);
   }
 
   private handleReset = () => {

@@ -4,7 +4,6 @@ import { motion } from 'framer-motion';
 export interface PageHeaderProps {
   title: string;
   description?: string;
-  eyebrow?: string;
   actions?: ReactNode;
   className?: string;
 }
@@ -12,7 +11,6 @@ export interface PageHeaderProps {
 export const PageHeader = ({
   title,
   description,
-  eyebrow,
   actions,
   className = '',
 }: PageHeaderProps) => (
@@ -23,7 +21,6 @@ export const PageHeader = ({
     transition={{ duration: 0.4, ease: [0.22, 1, 0.36, 1] }}
   >
     <div className="page-header__content">
-      {eyebrow ? <p className="page-header__eyebrow">{eyebrow}</p> : null}
       <h1 className="page-header__title display-title">{title}</h1>
       {description ? (
         <p className="page-header__description">{description}</p>

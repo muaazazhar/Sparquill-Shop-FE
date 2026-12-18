@@ -167,19 +167,18 @@ export function AdminLayout() {
         collapsedWidth={isMobile ? 0 : 80}
         trigger={isMobile ? null : undefined}
         width={240}
+        theme="light"
       >
         <div className={styles.brand}>
           <Link to={ROUTES.admin} style={{ color: 'inherit', textDecoration: 'none' }}>
             <BrandLogo
-              product="novacart"
+              product="shop"
               withWordmark={!collapsed}
               size={32}
-              color="#F8FAFC"
             />
           </Link>
         </div>
         <Menu
-          theme="dark"
           mode="inline"
           selectedKeys={[selectedKey]}
           items={menuItems}
@@ -200,7 +199,7 @@ export function AdminLayout() {
                 />
               )}
               <Link to={ROUTES.home} className={styles.storefrontLink}>
-                ← Back to storefront
+                Back to storefront
               </Link>
             </div>
 

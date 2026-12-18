@@ -1,12 +1,12 @@
 import type { ProductFilters } from '@/shared/types';
 
 export const STORAGE_KEYS = {
-  accessToken: 'novacart.accessToken',
-  refreshToken: 'novacart.refreshToken',
-  user: 'novacart.user',
-  theme: 'novacart.theme',
-  cart: 'novacart.cart',
-  wishlist: 'novacart.wishlist',
+  accessToken: 'sparquill-shop.accessToken',
+  refreshToken: 'sparquill-shop.refreshToken',
+  user: 'sparquill-shop.user',
+  theme: 'sparquill-shop.theme',
+  cart: 'sparquill-shop.cart',
+  wishlist: 'sparquill-shop.wishlist',
 } as const;
 
 export const ROUTES = {

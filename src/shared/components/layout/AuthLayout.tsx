@@ -1,26 +1,22 @@
 import { Link, Outlet } from 'react-router-dom';
 import { HomeOutlined } from '@ant-design/icons';
-import { BrandLogo, PRODUCTS } from '@/brand';
+import { BrandLogo } from '@/brand';
 import { ROUTES } from '@/shared/constants';
 import styles from './AuthLayout.module.scss';
 
 export function AuthLayout() {
-  const product = PRODUCTS.novacart;
-
   return (
     <div className={styles.layout}>
-      <aside className={styles.brandPanel} aria-hidden="false">
-        <div className={styles.brandGlow} />
+      <aside className={styles.brandPanel}>
+        <svg className={styles.spark} viewBox="10 12 40 40" aria-hidden="true">
+          <path d="M30 12C32 26 36 30 50 32C36 34 32 38 30 52C28 38 24 34 10 32C24 30 28 26 30 12Z" />
+        </svg>
         <div className={styles.brandContent}>
-          <BrandLogo product="novacart" size={48} color="#FFFFFF" />
-          <p className={styles.eyebrow}>Welcome to</p>
-          <h1 className={styles.brandTitle}>{product.name}</h1>
+          <BrandLogo withWordmark size={40} color="#FFFFFF" />
+          <p className={styles.brandTitle}>Your orders, favourites and addresses, saved</p>
           <p className={styles.brandCopy}>
-            {product.description} Sign in to track orders, save favorites, and
-            pick up where you left off.
-          </p>
-          <p className={styles.brandCopy} style={{ opacity: 0.75, marginTop: 16 }}>
-            Part of the Novalith Labs ecosystem.
+            Sign in to follow a delivery, finish a cart you started on another
+            device or reorder something you liked.
           </p>
         </div>
       </aside>

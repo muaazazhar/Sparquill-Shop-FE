@@ -42,7 +42,7 @@ export default function ForgotPasswordPage() {
     <>
       <PageMeta
         title="Reset password"
-        description="Request a password reset link for your NovaCart account."
+        description="Request a password reset link for your Sparquill Shop account."
       />
 
       <motion.div
@@ -52,7 +52,7 @@ export default function ForgotPasswordPage() {
         transition={{ duration: 0.35, ease: 'easeOut' }}
       >
         <div className={styles.header}>
-          <Typography.Title level={2} className={styles.title}>
+          <Typography.Title level={1} className={styles.title}>
             Reset password
           </Typography.Title>
           <p className={styles.subtitle}>

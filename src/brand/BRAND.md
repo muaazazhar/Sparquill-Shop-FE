@@ -1,13 +1,13 @@
-# @novalith/brand
+# @/brand
 
-Shared brand system for **Novalith Labs** products:
+Shared brand system for **Sparquill** products:
 
 | Product | Role |
 |---------|------|
-| Novalith Labs | Parent company |
-| NovaCart | Commerce |
-| NovaFlow | Workflow |
-| NovaHire | Recruiting |
+| Sparquill | Parent company |
+| Sparquill Shop | Commerce |
+| Sparquill Stock | Workflow |
+| Sparquill Talent | Recruiting |
 
 Designed as one ecosystem (Notion / Linear / Stripe / Vercel / Atlassian cohesion).
 
@@ -24,10 +24,10 @@ All marks share:
 
 | Mark | Meaning |
 |------|---------|
-| Novalith | Hex + crystalline N facet |
-| NovaCart | Hex + geometric shopping bag |
-| NovaFlow | Hex + workflow nodes |
-| NovaHire | Hex + person / briefcase |
+| Sparquill | Hex + crystalline N facet |
+| Sparquill Shop | Hex + geometric shopping bag |
+| Sparquill Stock | Hex + workflow nodes |
+| Sparquill Talent | Hex + person / briefcase |
 
 ### Assets
 
@@ -45,19 +45,19 @@ assets/
 
 | Token | Hex |
 |-------|-----|
-| Primary | `#2563EB` |
-| Secondary | `#7C3AED` |
-| Accent | `#06B6D4` |
-| Success | `#10B981` |
-| Warning | `#F59E0B` |
-| Danger | `#EF4444` |
-| Background | `#F8FAFC` |
-| Dark Background | `#0F172A` |
+| Primary | `#0F7A5F` |
+| Secondary | `#52615A` |
+| Accent | `#1F6F8B` |
+| Success | `#2E8540` |
+| Warning | `#B7791F` |
+| Danger | `#C8372D` |
+| Background | `#F7F6F2` |
+| Dark Background | `#16191D` |
 | Surface | `#FFFFFF` |
-| Dark Surface | `#1E293B` |
-| Border | `#E2E8F0` |
-| Primary Text | `#0F172A` |
-| Secondary Text | `#64748B` |
+| Dark Surface | `#1F2328` |
+| Border | `#E3E1DB` |
+| Primary Text | `#16191D` |
+| Secondary Text | `#5F6368` |
 
 Use `palette` / `--nl-*` CSS variables. Never hardcode hex in UI.
 
@@ -67,17 +67,17 @@ Use `palette` / `--nl-*` CSS variables. Never hardcode hex in UI.
 
 | Role | Family |
 |------|--------|
-| Headings | Manrope |
+| Headings | Host Grotesk |
 | Body | Inter |
-| Numbers / code | JetBrains Mono |
+| Numbers / code | Atkinson Hyperlegible Mono |
 
 ```ts
-import { fontFamilies } from '@novalith/brand';
+import { fontFamilies } from '@/brand';
 ```
 
 ```css
-@import '@novalith/brand/css/fonts.css';
-@import '@novalith/brand/css/tokens.css';
+@import '@/brand/css/fonts.css';
+@import '@/brand/css/tokens.css';
 ```
 
 ---
@@ -88,7 +88,7 @@ Lucide React with shared defaults:
 
 ```ts
 import { ShoppingBag } from 'lucide-react';
-import { ICON_DEFAULTS } from '@novalith/brand';
+import { ICON_DEFAULTS } from '@/brand';
 
 <ShoppingBag {...ICON_DEFAULTS} size={18} />
 ```
@@ -99,7 +99,7 @@ import { ICON_DEFAULTS } from '@novalith/brand';
 
 ```tsx
 import { ConfigProvider, theme as antdTheme } from 'antd';
-import { lightTheme, darkTheme, cssVariables } from '@novalith/brand';
+import { lightTheme, darkTheme, cssVariables } from '@/brand';
 
 const isDark = mode === 'dark';
 
@@ -135,7 +135,7 @@ import {
   shadows,
   motion,
   componentTokens,
-} from '@novalith/brand';
+} from '@/brand';
 ```
 
 Includes:
@@ -152,10 +152,10 @@ Includes:
 ## React components
 
 ```tsx
-import { BrandLogo, LoadingLogo } from '@novalith/brand';
+import { BrandLogo, LoadingLogo } from '@/brand';
 
-<BrandLogo product="novacart" withWordmark withCompany />
-<LoadingLogo product="novacart" fullscreen />
+<BrandLogo product="shop" withWordmark withCompany />
+<LoadingLogo product="shop" fullscreen />
 ```
 
 ---
@@ -166,10 +166,10 @@ From a sibling repo (file dependency):
 
 ```bash
 # package.json
-"@novalith/brand": "file:../novalith-brand"
+"@/brand": "file:../brand-brand"
 ```
 
-Or copy `src/brand` into each FE (NovaCart already uses this pattern).
+Or copy `src/brand` into each FE (Sparquill Shop already uses this pattern).
 
 ---
 

@@ -1,5 +1,5 @@
 /**
- * Component-level design tokens — Novalith Labs
+ * Component-level design tokens — Sparquill
  * Use these with Ant Design theme overrides and custom CSS.
  * Never hardcode spacing/radius/colors in UI.
  */
@@ -25,7 +25,7 @@ export const buttonTokens = {
     },
     secondary: {
       bg: palette.secondarySoft,
-      bgHover: 'rgba(124, 58, 237, 0.16)',
+      bgHover: 'rgba(82, 97, 90, 0.16)',
       text: palette.secondary,
       border: 'transparent',
     },
@@ -43,7 +43,7 @@ export const buttonTokens = {
     danger: {
       bg: palette.danger,
       text: palette.textInverse,
-      bgHover: '#DC2626',
+      bgHover: '#A92C23',
     },
   },
 } as const;
@@ -67,10 +67,10 @@ export const formTokens = {
 } as const;
 
 export const tableTokens = {
-  headerBg: '#F1F5F9',
+  headerBg: '#F0EEEA',
   headerColor: palette.textSecondary,
   headerWeight: fontWeights.semibold,
-  rowHoverBg: 'rgba(37, 99, 235, 0.04)',
+  rowHoverBg: 'rgba(15, 122, 95, 0.04)',
   border: palette.border,
   radius: radius.md,
   cellPaddingY: spacing[3],
@@ -83,7 +83,7 @@ export const modalTokens = {
   radius: radius.lg,
   padding: spacing[8],
   headerGap: spacing[4],
-  mask: 'rgba(15, 23, 42, 0.45)',
+  mask: 'rgba(22, 25, 29, 0.45)',
   shadow: shadows.xl,
   width: { sm: 420, md: 560, lg: 720 },
 } as const;
@@ -113,8 +113,8 @@ export const notificationTokens = {
 } as const;
 
 export const skeletonTokens = {
-  baseColor: '#E2E8F0',
-  highlightColor: '#F1F5F9',
+  baseColor: '#E3E1DB',
+  highlightColor: '#F0EEEA',
   radius: radius.sm,
   duration: motion.duration.slower,
 } as const;

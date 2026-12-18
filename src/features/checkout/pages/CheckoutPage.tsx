@@ -154,7 +154,7 @@ export default function CheckoutPage() {
   if (!isAuthenticated) {
     return (
       <>
-        <PageMeta title="Checkout" description="Complete your NovaCart purchase." />
+        <PageMeta title="Checkout" description="Complete your Sparquill Shop purchase." />
         <div className="container section">
           <PageHeader title="Checkout" />
           <div className={`${styles.authPrompt} glass`}>
@@ -182,7 +182,7 @@ export default function CheckoutPage() {
   if (!cartLoading && lines.length === 0) {
     return (
       <>
-        <PageMeta title="Checkout" description="Complete your NovaCart purchase." />
+        <PageMeta title="Checkout" description="Complete your Sparquill Shop purchase." />
         <div className="container section">
           <PageHeader title="Checkout" />
           <EmptyState
@@ -199,7 +199,7 @@ export default function CheckoutPage() {
 
   return (
     <>
-      <PageMeta title="Checkout" description="Complete your NovaCart purchase." />
+      <PageMeta title="Checkout" description="Complete your Sparquill Shop purchase." />
 
       <div className="container section">
         <PageHeader

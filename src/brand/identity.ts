@@ -1,17 +1,12 @@
-/**
- * Novalith Labs — brand identity constants
- * Shared across NovaCart, NovaFlow, and NovaHire.
- */
+/** Sparquill brand identity, shared by every product. */
 
 export const COMPANY = {
-  name: 'Novalith Labs',
-  legalName: 'Novalith Labs, Inc.',
-  shortName: 'Novalith',
-  tagline: 'Software with crystalline clarity.',
-  domain: 'novalith.app',
+  name: 'Sparquill',
+  tagline: 'Software for online sellers and growing businesses',
+  domain: 'sparquill.com',
 } as const;
 
-export type ProductId = 'novacart' | 'novaflow' | 'novahire' | 'novalith';
+export type ProductId = 'sparquill' | 'talent' | 'stock' | 'shop' | 'market';
 
 export interface ProductIdentity {
   id: ProductId;
@@ -21,31 +16,37 @@ export interface ProductIdentity {
 }
 
 export const PRODUCTS: Record<ProductId, ProductIdentity> = {
-  novalith: {
-    id: 'novalith',
-    name: 'Novalith Labs',
-    tagline: 'Software with crystalline clarity.',
-    description: 'The company behind NovaCart, NovaFlow, and NovaHire.',
+  sparquill: {
+    id: 'sparquill',
+    name: 'Sparquill',
+    tagline: 'Software for online sellers and growing businesses',
+    description: 'The company behind Sparquill Talent, Stock, Shop and Market.',
   },
-  novacart: {
-    id: 'novacart',
-    name: 'NovaCart',
-    tagline: 'Commerce, refined.',
-    description: 'Premium eCommerce for modern brands.',
+  talent: {
+    id: 'talent',
+    name: 'Sparquill Talent',
+    tagline: 'Post jobs, track applicants and book interviews',
+    description: 'Recruiting software for hiring teams and the people applying to them.',
   },
-  novaflow: {
-    id: 'novaflow',
-    name: 'NovaFlow',
-    tagline: 'Work that moves.',
-    description: 'Workflow automation for high-performing teams.',
+  stock: {
+    id: 'stock',
+    name: 'Sparquill Stock',
+    tagline: 'Know who has what',
+    description: 'Inventory, requests and returns for every department in the company.',
   },
-  novahire: {
-    id: 'novahire',
-    name: 'NovaHire',
-    tagline: 'Hiring without friction.',
-    description: 'Recruiting software for deliberate teams.',
+  shop: {
+    id: 'shop',
+    name: 'Sparquill Shop',
+    tagline: 'An online shop with its admin built in',
+    description: 'Browse, order and track purchases in one account.',
+  },
+  market: {
+    id: 'market',
+    name: 'Sparquill Market',
+    tagline: 'Everyday shopping from your phone',
+    description: 'Browse the catalogue, pay how you like and follow your order.',
   },
 } as const;
 
 /** Active product for this frontend package */
-export const ACTIVE_PRODUCT: ProductId = 'novacart';
+export const ACTIVE_PRODUCT: ProductId = 'shop';

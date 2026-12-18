@@ -17,7 +17,7 @@ const img = (id: string, w = 900, h = 1100) =>
 export const mockUsers: User[] = [
   {
     id: 'user-1',
-    email: 'alex@novacart.app',
+    email: 'alex@shop.sparquill.com',
     firstName: 'Alex',
     lastName: 'Morgan',
     avatar: img('photo-1472099645785-5658abf4ff4e', 200, 200),
@@ -27,7 +27,7 @@ export const mockUsers: User[] = [
   },
   {
     id: 'user-2',
-    email: 'admin@novacart.app',
+    email: 'admin@shop.sparquill.com',
     firstName: 'Jordan',
     lastName: 'Lee',
     avatar: img('photo-1494790108377-be9c29b29330', 200, 200),
@@ -37,7 +37,7 @@ export const mockUsers: User[] = [
   },
   {
     id: 'user-3',
-    email: 'sam@novacart.app',
+    email: 'sam@shop.sparquill.com',
     firstName: 'Sam',
     lastName: 'Rivera',
     role: 'manager',
@@ -872,6 +872,6 @@ export const DEMO_CREDENTIALS = {
     email: 'michael.miller7@example.com',
     password: 'Customer@123',
   },
-  admin: { email: 'admin@novacart.com', password: 'Admin@123456' },
-  manager: { email: 'admin@novacart.com', password: 'Admin@123456' },
+  admin: { email: 'admin@shop.sparquill.com', password: 'Admin@123456' },
+  manager: { email: 'admin@shop.sparquill.com', password: 'Admin@123456' },
 } as const;

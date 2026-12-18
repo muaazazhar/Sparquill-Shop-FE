@@ -247,7 +247,7 @@ export default function AdminProductsPage() {
   if (isError && !isLoading) {
     return (
       <>
-        <PageMeta title="Products" description="Manage NovaCart product catalog." />
+        <PageMeta title="Products" description="Manage Sparquill Shop product catalog." />
         <ErrorState onRetry={() => void refetch()} />
       </>
     );
@@ -255,7 +255,7 @@ export default function AdminProductsPage() {
 
   return (
     <>
-      <PageMeta title="Products" description="Manage NovaCart product catalog." />
+      <PageMeta title="Products" description="Manage Sparquill Shop product catalog." />
 
       <motion.div
         className={styles.page}
@@ -264,7 +264,6 @@ export default function AdminProductsPage() {
         transition={{ duration: 0.35, ease: [0.22, 1, 0.36, 1] }}
       >
         <PageHeader
-          eyebrow="Catalog"
           title="Products"
           description="Create, edit, and organize products in your storefront catalog."
           actions={
