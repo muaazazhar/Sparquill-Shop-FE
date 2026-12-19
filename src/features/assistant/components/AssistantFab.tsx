@@ -2,12 +2,17 @@ import { FloatButton, Tooltip } from 'antd';
 import { CommentOutlined, CloseOutlined } from '@ant-design/icons';
 import { AnimatePresence, motion } from 'framer-motion';
 import { useAppDispatch, useAppSelector } from '@/app/store';
+import { useMediaQuery } from '@/shared/hooks/useMediaQuery';
 import { toggleAssistant } from '../slice/assistantSlice';
 import styles from './assistant.module.scss';
 
 export function AssistantFab() {
   const dispatch = useAppDispatch();
   const isOpen = useAppSelector((state) => state.assistant.isOpen);
+  const isMobile = useMediaQuery('(max-width: 767px)');
+
+  // On phones the open panel fills the screen, so the button would cover Send.
+  if (isOpen && isMobile) return null;
 
   return (
     <div className={styles.fabWrap}>

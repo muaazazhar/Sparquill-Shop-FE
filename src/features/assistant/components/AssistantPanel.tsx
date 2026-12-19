@@ -80,7 +80,7 @@ export function AssistantPanel() {
           </span>
           <div>
             <h2>Shopping Assistant</h2>
-            <p>Find, compare, and complete your cart</p>
+            <p>Find and compare products</p>
           </div>
         </div>
         <div className={styles.panelActions}>
@@ -132,8 +132,8 @@ export function AssistantPanel() {
               <div className={styles.emptyIntro}>
                 <h3 className={styles.emptyTitle}>What are you shopping for?</h3>
                 <p className={styles.emptyCopy}>
-                  I can search the catalog, compare products, answer product
-                  questions, and suggest cart add-ons.
+                  I can search the catalog, compare two products and show prices
+                  and ratings.
                 </p>
                 <SuggestedPrompts
                   onSelect={sendMessage}
@@ -155,16 +155,16 @@ export function AssistantPanel() {
                 prompts={[
                   {
                     id: 'q1',
-                    label: 'Compare top sneakers',
+                    label: 'Compare shoes and sneakers',
                     prompt:
-                      'Compare the Trail Knit Sneaker and the Ridge Hiking Boot',
+                      'Compare the Trail Running Shoes and the Canvas Sneakers',
                     intent: 'compare',
                   },
                   {
                     id: 'q2',
-                    label: 'Complete my cart',
-                    prompt: 'What should I add to finish my cart?',
-                    intent: 'cart',
+                    label: 'Anything under $60',
+                    prompt: 'Show me anything under $60',
+                    intent: 'find',
                   },
                 ]}
               />

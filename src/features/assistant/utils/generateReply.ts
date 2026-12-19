@@ -12,34 +12,28 @@ const createId = (prefix: string) =>
 
 export const SUGGESTED_PROMPTS: SuggestedPrompt[] = [
   {
-    id: 'find-outerwear',
-    label: 'Find outerwear under $250',
-    prompt: 'Find outerwear under $250',
+    id: 'find-headphones',
+    label: 'Find wireless headphones under $300',
+    prompt: 'Find wireless headphones under $300',
     intent: 'find',
   },
   {
-    id: 'compare-sneakers',
-    label: 'Compare Trail Knit vs Ridge Boot',
-    prompt: 'Compare the Trail Knit Sneaker and the Ridge Hiking Boot',
+    id: 'compare-shoes',
+    label: 'Compare running shoes and sneakers',
+    prompt: 'Compare the Trail Running Shoes and the Canvas Sneakers',
     intent: 'compare',
   },
   {
-    id: 'recommend-desk',
-    label: 'Recommend desk essentials',
-    prompt: 'Recommend products for a calm workspace',
+    id: 'recommend-fitness',
+    label: 'Recommend yoga and fitness gear',
+    prompt: 'Recommend yoga and fitness gear',
     intent: 'recommend',
   },
   {
-    id: 'ask-merino',
-    label: 'Ask about the Merino Overshirt',
-    prompt: 'Tell me about the Merino Overshirt — fabric, fit, and who it is for',
+    id: 'ask-jacket',
+    label: 'Ask about the Denim Jacket',
+    prompt: 'Tell me about the Denim Jacket',
     intent: 'question',
-  },
-  {
-    id: 'cart-complete',
-    label: 'Complete my cart',
-    prompt: 'What should I add to finish my cart?',
-    intent: 'cart',
   },
 ];
 

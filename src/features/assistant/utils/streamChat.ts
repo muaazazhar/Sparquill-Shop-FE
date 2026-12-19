@@ -52,7 +52,8 @@ async function* streamRemoteReply(
       Accept: 'text/event-stream',
       ...(token ? { Authorization: `Bearer ${token}` } : {}),
     },
-    body: JSON.stringify({ ...request, stream: true }),
+    // The API rejects unknown fields, so the conversation and cart ids stay in the browser.
+    body: JSON.stringify({ message: request.message, stream: true }),
   });
 
   if (!response.ok) {
@@ -93,7 +94,12 @@ async function* streamRemoteReply(
       if (!payload || payload === '[DONE]') continue;
 
       try {
-        yield JSON.parse(payload) as StreamEvent;
+        const event = JSON.parse(payload) as { content?: string; error?: string };
+        if (event.error) {
+          yield { type: 'error', message: event.error };
+          return;
+        }
+        if (event.content) yield { type: 'token', content: event.content };
       } catch {
         yield { type: 'token', content: payload };
       }

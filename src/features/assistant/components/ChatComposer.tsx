@@ -43,7 +43,7 @@ export function ChatComposer({
         value={value}
         onChange={(event) => setValue(event.target.value)}
         onKeyDown={handleKeyDown}
-        placeholder="Ask about products, comparisons, or cart ideas…"
+        placeholder="Ask for a product, a price or a comparison…"
         autoSize={{ minRows: 1, maxRows: 4 }}
         disabled={disabled}
         aria-label="Message the shopping assistant"
