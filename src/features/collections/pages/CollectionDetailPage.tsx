@@ -40,10 +40,10 @@ export default function CollectionDetailPage() {
     { skip: !slug || !collection },
   );
 
-  const matchedProducts =
-    productsData?.data.filter((product) =>
-      productIds.length ? productIds.includes(product.id) : true,
-    ) ?? [];
+  // productIds holds the collection's own order; the products API sorts by date.
+  const matchedProducts = (productsData?.data ?? [])
+    .filter((product) => (productIds.length ? productIds.includes(product.id) : true))
+    .sort((a, b) => productIds.indexOf(a.id) - productIds.indexOf(b.id));
 
   const total = matchedProducts.length;
   const totalPages = Math.max(1, Math.ceil(total / pageSize));
